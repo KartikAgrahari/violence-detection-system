@@ -1,0 +1,14 @@
+# Data & videos
+data/
+test_videos/
+
+# Models
+models/*.pth
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env
